@@ -1,0 +1,19 @@
+---
+import '~/styles/global.css';
+import Base from '@chirag127/oriz-shell/BaseLayout.astro';
+import Footer from '@chirag127/oriz-shell/Footer.astro';
+import Header from '@chirag127/oriz-shell/Header.astro';
+
+interface Props { title?: string; description?: string }
+const { title = 'Home and living', description = 'ORIZ home and living: guides for the home. Coming soon.' } = Astro.props;
+const nav = [
+  { label: 'Home', href: '/home/' },
+  { label: 'All tools', href: '/tools/' },
+];
+---
+
+<Base title={title} description={description} siteName="ORIZ Home" siteUrl="https://oriz.in" jsonLd={[]}>
+  <Header slot="header" name="ORIZ Home" homeHref="/home/" section="Home" nav={nav} />
+  <slot />
+  <Footer slot="footer" name="ORIZ Home" blurb="Home and living guides for ORIZ." sectionTitle="Home" links={nav} toolsTitle="Home" tools={[]} more={[]} credit="Guides cite official sources." />
+</Base>
