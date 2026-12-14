@@ -1,0 +1,16 @@
+{
+  "$schema": "https://oriz.in/oriz.schema.json",
+  "name": "Home",
+  "path": "/home/",
+  "category": "home",
+  "description": "ORIZ home and living category (coming soon)",
+  "status": "live",
+  "icon": "folder",
+  "items": [
+    {
+      "name": ".gitkeep",
+      "path": "/home/.gitkeep/",
+      "status": "planned"
+    }
+  ]
+}
