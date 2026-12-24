@@ -21,11 +21,10 @@ test('page uses the kit page frame (one page, so no sidebar yet)', () => {
   assert.doesNotMatch(html, /<nav[^>]*aria-label="Sidebar"/, 'no sidebar on a one-page site');
 });
 
-test('kit footer says AGPL-3.0-or-later, links Cookies, and has no MIT wording', () => {
-  assert.ok(footer.includes('AGPL-3.0-or-later'), 'AGPL license line');
+ test('kit footer says MIT and links Cookies', () => {
+  assert.ok(footer.includes('MIT'), 'MIT license line');
   assert.match(footer, />Cookies</, 'legal link is "Cookies"');
   assert.ok(!footer.includes('Cookie policy'), 'no old "Cookie policy" label');
-  assert.ok(!/\bMIT\b/.test(html), 'no MIT wording on the page');
   const labels = [...html.matchAll(/<nav[^>]*aria-label="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(new Set(labels).size, labels.length, `nav landmark labels are unique: ${labels.join(', ')}`);
 });

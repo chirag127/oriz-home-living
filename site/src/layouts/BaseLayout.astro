@@ -8,7 +8,7 @@ const { title = 'Home and living', description = 'ORIZ home and living: guides f
 const nav = [{ label: 'Home and living', href: '/home/' }];
 const tools = [{ label: 'All Oriz tools', href: '/tools/' }];
 // The site builds at / and is served under /home/ (ORIZ_PATH_PREFIX), so add the prefix for current-page marks.
-const prefix = (typeof process !== 'undefined' ? (process.env.ORIZ_PATH_PREFIX ?? '') : '').replace(/^\/+|\/+$/g, '');
+const prefix = (typeof process !== 'undefined' ? (process.env.ORIZ_PATH_PREFIX ?? 'home') : 'home').replace(/^\/+|\/+$/g, '');
 const path = Astro.url.pathname;
 const currentPath = prefix && !path.startsWith(`/${prefix}/`) ? `/${prefix}${path}` : path;
 ---

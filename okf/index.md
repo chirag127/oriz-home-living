@@ -2,7 +2,7 @@
 okf_version: "0.3"
 title: "oriz-home-living knowledge"
 description: "Repository scope, commands, and navigation for oriz-home-living within the ORIZ site family."
-license: AGPL-3.0-or-later
+license: MIT
 ---
 
 # oriz-home-living knowledge
