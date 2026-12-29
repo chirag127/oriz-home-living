@@ -1,6 +1,6 @@
 ---
 import '~/styles/global.css';
-import PageFrame from '@chirag127/oriz-shell/PageFrame.astro';
+import PageFrame from '@chirag127/oriz-astro/PageFrame.astro';
 
 interface Props { title?: string; description?: string }
 const { title = 'Home and living', description = 'ORIZ home and living: guides for the home. Coming soon.' } = Astro.props;
@@ -19,8 +19,17 @@ const currentPath = prefix && !path.startsWith(`/${prefix}/`) ? `/${prefix}${pat
   siteName="ORIZ Home"
   siteUrl="https://oriz.in"
   jsonLd={[]}
-  header={{ name: 'ORIZ Home', homeHref: '/home/', section: 'Home', nav, tools, currentPath }}
+  header={{ name: 'ORIZ Home', homeHref: '/home/', nav, tools, currentPath }}
   footer={{
+    copyright: 'Open source under ',
+    license: 'MIT',
+    home: { label: 'Oriz home', href: '/' },
+    legal: [
+      { label: 'Privacy policy', href: '/legal/privacy/' },
+      { label: 'Terms of use', href: '/legal/terms/' },
+      { label: 'Cookies', href: '/legal/cookies/' },
+    ],
+    sourceHref: 'https://github.com/chirag127/oriz-home-living',
     name: 'ORIZ Home',
     blurb: 'Home and living guides for ORIZ.',
     sectionTitle: 'Home',
