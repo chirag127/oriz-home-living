@@ -1,0 +1,11 @@
+{
+  "name": "home-living",
+  "canonical": "https://oriz.in/home/",
+  "light": true,
+  "startupWrites": [],
+  "href": "/home/THIRD_PARTY_NOTICES.txt",
+  "status": 200,
+  "noticeSha256": "44de4759bc6ed4d6a1a2513357a041fefc9c29b2d597766464a04ccc5fa8580b",
+  "matchesFile": true,
+  "pass": true
+}
